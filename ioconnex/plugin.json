@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "hello@ioconnex.dev",
+    "name": "IOConnex LLC",
+    "url": "https://ioconnex.dev"
+  },
+  "description": "IOConnex for Hermes Agent \u2014 web search and page fetch, document-to-Markdown conversion, live price checking, and agent-trust evidence from IOConnex's four hosted MCP servers, pay-per-call in USDC via x402 after free monthly tiers",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "ioconnex-search": {
+          "trust": "untrusted"
+        },
+        "ioconnex-document-converter": {
+          "trust": "untrusted"
+        },
+        "ioconnex-price-tracker": {
+          "trust": "untrusted"
+        },
+        "ioconnex-agent-trust": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  },
+  "homepage": "https://ioconnex.dev",
+  "keywords": [
+    "ioconnex",
+    "web-search",
+    "fetch",
+    "document-conversion",
+    "pdf",
+    "ocr",
+    "markdown",
+    "price-tracking",
+    "shopping",
+    "price-comparison",
+    "agent-trust",
+    "credentials",
+    "consent",
+    "reputation",
+    "mcp",
+    "x402"
+  ],
+  "license": "MIT",
+  "name": "ioconnex",
+  "repository": "https://github.com/Anon2052/ioconnex-hermes-plugins",
+  "version": "1.1.0"
+}
